@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+/* Tippy styles for mentions */
+.tippy-box {
+  position: relative;
+  background-color: transparent;
+  outline: 0;
+  transition-property: transform, visibility, opacity;
+}
+.tippy-content {
+  position: relative;
+  z-index: 1;
+}
+[data-tippy-root] {
+  max-width: calc(100vw - 10px);
+}
